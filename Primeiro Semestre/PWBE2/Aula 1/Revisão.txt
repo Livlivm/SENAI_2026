@@ -1,0 +1,13 @@
+//clona-copiar repositor do git
+abra o termina e digita as seguintes coisas
+git clone https://github.com/Livlivm/SENAI_2026.git
+
+
+//Atualizar Repositorio WEB
+git add . (verifica arquivos alterados )
+git commit -m "coloca comentário sobre oq foi realizado"
+git push //ele envia as alterais para o repositório 
+
+
+//Atualizar Repositorio local 
+git pull 
