@@ -7,7 +7,7 @@ git clone https://github.com/Livlivm/SENAI_2026.git
 git add . (verifica arquivos alterados )
 git commit -m "coloca comentário sobre oq foi realizado"
 git push //ele envia as alterais para o repositório 
-
-
 //Atualizar Repositorio local 
 git pull 
+
+//Criação de Branchs 
